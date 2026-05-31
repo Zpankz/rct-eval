@@ -1,0 +1,36 @@
+{
+  "name": "rct-eval",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Atomic workflow for double-blind red-team multi-agent evaluation.",
+  "keywords": [
+    "atomic-package",
+    "pi-package",
+    "workflow",
+    "multi-agent",
+    "evaluation"
+  ],
+  "atomic": {
+    "workflows": [
+      "./.atomic/workflows"
+    ]
+  },
+  "pi": {
+    "workflows": [
+      "./.atomic/workflows"
+    ]
+  },
+  "scripts": {
+    "test": "npx --no-install tsx tests/rct-eval.test.ts && npx --no-install tsx tests/red-team-regression.test.ts",
+    "test:dry-run": "npx --no-install tsx tests/dry-run-artifacts.test.ts",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "workflow:smoke": "npx --no-install tsx scripts/smoke-workflow.ts",
+    "validate": "npm run test && npm run typecheck && npm run workflow:smoke"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.30",
+    "tsx": "^4.20.5",
+    "typescript": "^5.9.3"
+  }
+}

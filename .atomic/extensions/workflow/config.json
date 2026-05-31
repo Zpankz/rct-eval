@@ -1,0 +1,8 @@
+{
+  "workflows": {
+    "rct-eval": {
+      "path": "./.atomic/workflows/rct-eval.ts"
+    }
+  },
+  "persistRuns": true
+}

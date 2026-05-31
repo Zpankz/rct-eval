@@ -1,0 +1,18 @@
+node_modules/
+dist/
+coverage/
+.DS_Store
+
+# Local workflow run artifacts
+/rct-eval/
+/artifact-manifest.json
+/intake-contract.md
+/round-*/
+
+# br/bv local SQLite/cache files
+.bv/
+.beads.db
+.beads/*.db
+.beads/*.db-shm
+.beads/*.db-wal
+.beads/last-touched
